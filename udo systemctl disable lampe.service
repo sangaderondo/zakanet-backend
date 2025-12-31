@@ -1,0 +1,19 @@
+○ lampe.service - LampeConnectee Backend Flask GPIO
+     Loaded: loaded (]8;;file://pi/etc/systemd/system/lampe.service\/etc/systemd/system/lampe.service]8;;\; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: inactive (dead) since Mon 2025-12-29 07:43:29 GMT; 12s ago
+   Duration: 3min 23.985s
+ Invocation: dad7efa1550f4dfda0a927962a517f24
+    Process: 1648 ExecStart=/usr/bin/python3 /home/pi/lampe/app.py (code=killed, signal=TERM)
+   Main PID: 1648 (code=killed, signal=TERM)
+        CPU: 1.559s
+
+Dec 29 07:42:32 pi python3[1648]: 192.168.1.100 - - [29/Dec/2025 07:42:32] "GET /relays/all HTTP/1.1" 200 -
+Dec 29 07:42:35 pi python3[1648]: 192.168.1.100 - - [29/Dec/2025 07:42:35] "GET /relays/all HTTP/1.1" 200 -
+Dec 29 07:42:38 pi python3[1648]: 192.168.1.100 - - [29/Dec/2025 07:42:38] "GET /relays/all HTTP/1.1" 200 -
+Dec 29 07:42:41 pi python3[1648]: 192.168.1.100 - - [29/Dec/2025 07:42:41] "GET /relays/all HTTP/1.1" 200 -
+Dec 29 07:42:44 pi python3[1648]: 192.168.1.100 - - [29/Dec/2025 07:42:44] "GET /relays/all HTTP/1.1" 200 -
+Dec 29 07:42:47 pi python3[1648]: 192.168.1.100 - - [29/Dec/2025 07:42:47] "GET /relays/all HTTP/1.1" 200 -
+Dec 29 07:43:29 pi systemd[1]: Stopping lampe.service - LampeConnectee Backend Flask GPIO...
+Dec 29 07:43:29 pi systemd[1]: lampe.service: Deactivated successfully.
+Dec 29 07:43:29 pi systemd[1]: Stopped lampe.service - LampeConnectee Backend Flask GPIO.
+Dec 29 07:43:29 pi systemd[1]: lampe.service: Consumed 1.559s CPU time.
